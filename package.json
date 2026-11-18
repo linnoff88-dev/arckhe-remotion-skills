@@ -1,0 +1,29 @@
+{
+	"name": "remotion-skills",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Remotion Skills - Video creation templates and best practices",
+	"repository": {
+		"url": "https://github.com/inematds/remotion-skills"
+	},
+	"scripts": {
+		"dev": "remotion studio",
+		"build": "remotion render",
+		"render": "remotion render"
+	},
+	"dependencies": {
+		"react": "^18.3.1",
+		"react-dom": "^18.3.1",
+		"remotion": "^4.0.242",
+		"@remotion/cli": "^4.0.242",
+		"@remotion/bundler": "^4.0.242",
+		"@remotion/shapes": "^4.0.242",
+		"@remotion/lottie": "^4.0.242",
+		"@remotion/google-fonts": "^4.0.242"
+	},
+	"devDependencies": {
+		"typescript": "^5.7.3",
+		"@types/react": "^18.3.18",
+		"@types/node": "^22.10.7"
+	}
+}
