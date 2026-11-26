@@ -26,7 +26,7 @@ const FeatureItem: React.FC<{
   const x = interpolate(progress, [0, 1], [-100, 0]);
   const opacity = interpolate(progress, [0, 1], [0, 1]);
 
-  // Animação do checkmark
+  // Animaçêo do checkmark
   const checkProgress = spring({
     frame: frame - index * 10 - 5,
     fps,

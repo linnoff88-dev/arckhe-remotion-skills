@@ -17,12 +17,12 @@ interface PromoVideoProps {
  * PromoVideo - Vídeo promocional gerado a partir de dados de um site
  *
  * Estrutura do vídeo (300 frames = 10 segundos a 30fps):
- * - Intro (0-90): Título, descrição e screenshot
- * - Transição (85-100)
+ * - Intro (0-90): Título, descriçêo e screenshot
+ * - Transiçêo (85-100)
  * - Stats (90-165): Estatísticas animadas
- * - Transição (160-175)
+ * - Transiçêo (160-175)
  * - Features (165-240): Lista de features
- * - Transição (235-250)
+ * - Transiçêo (235-250)
  * - CTA (240-300): Call to action final
  */
 export const PromoVideo: React.FC<PromoVideoProps> = ({
@@ -30,7 +30,7 @@ export const PromoVideo: React.FC<PromoVideoProps> = ({
 }) => {
   const { title, description, stats, colors, screenshots, features, cta } = siteData;
 
-  // Duração de cada cena (em frames)
+  // Duraçêo de cada cena (em frames)
   const INTRO_START = 0;
   const INTRO_DURATION = 90;
 
@@ -57,7 +57,7 @@ export const PromoVideo: React.FC<PromoVideoProps> = ({
         />
       </Sequence>
 
-      {/* Transição 1 */}
+      {/* Transiçêo 1 */}
       <Sequence from={INTRO_DURATION - TRANSITION_DURATION} durationInFrames={TRANSITION_DURATION}>
         <Transition type="wipe" colors={colors} duration={TRANSITION_DURATION} />
       </Sequence>
@@ -67,7 +67,7 @@ export const PromoVideo: React.FC<PromoVideoProps> = ({
         <StatsScene stats={stats} colors={colors} />
       </Sequence>
 
-      {/* Transição 2 */}
+      {/* Transiçêo 2 */}
       <Sequence from={STATS_START + STATS_DURATION - TRANSITION_DURATION} durationInFrames={TRANSITION_DURATION}>
         <Transition type="zoom" colors={colors} duration={TRANSITION_DURATION} />
       </Sequence>
@@ -77,7 +77,7 @@ export const PromoVideo: React.FC<PromoVideoProps> = ({
         <FeaturesScene features={features} colors={colors} />
       </Sequence>
 
-      {/* Transição 3 */}
+      {/* Transiçêo 3 */}
       <Sequence from={FEATURES_START + FEATURES_DURATION - TRANSITION_DURATION} durationInFrames={TRANSITION_DURATION}>
         <Transition type="slide" colors={colors} duration={TRANSITION_DURATION} />
       </Sequence>

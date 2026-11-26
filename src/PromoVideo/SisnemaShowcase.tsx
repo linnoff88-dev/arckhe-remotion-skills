@@ -12,8 +12,8 @@ const sisnemaColors = {
 
 const sisnemaData = {
   title: 'SISNEMA',
-  subtitle: 'Inovação e Conhecimento',
-  description: 'Pioneiros em soluções de tecnologia e educação corporativa no Rio de Janeiro. Transformando carreiras desde 1995.',
+  subtitle: 'Inovaçêo e Conhecimento',
+  description: 'Pioneiros em soluções de tecnologia e educaçêo corporativa no Rio de Janeiro. Transformando carreiras desde 1995.',
   stats: [
     { label: 'Turmas Realizadas', value: '+3.830' },
     { label: 'Alunos Formados', value: '+54.000' },
@@ -28,7 +28,7 @@ const sisnemaData = {
   ],
   courses: [
     'MAZ800: Windows Server Admin',
-    'SS3187: Formação Linux (96h)',
+    'SS3187: Formaçêo Linux (96h)',
     'MD102T: Microsoft 365 Admin',
     'SS3136: Redes Multiplataforma',
     'INEMA: Inteligência Artificial',
@@ -47,7 +47,7 @@ const sisnemaData = {
  * SisnemaShowcase - Vídeo promocional com TV rotativa
  *
  * Features:
- * - TV 3D com rotação contínua
+ * - TV 3D com rotaçêo contínua
  * - Contadores animados
  * - Scroll do site dentro da TV
  * - Partículas e efeitos visuais

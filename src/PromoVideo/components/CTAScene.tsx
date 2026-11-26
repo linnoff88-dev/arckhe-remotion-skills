@@ -48,7 +48,7 @@ export const CTAScene: React.FC<CTASceneProps> = ({
   const urlY = interpolate(urlProgress, [0, 1], [20, 0]);
   const urlOpacity = interpolate(urlProgress, [0, 1], [0, 1]);
 
-  // Efeito de pulse no botão
+  // Efeito de pulse no botêo
   const pulse = interpolate(
     Math.sin(frame * 0.15),
     [-1, 1],
@@ -135,7 +135,7 @@ export const CTAScene: React.FC<CTASceneProps> = ({
           {title}
         </h1>
 
-        {/* Botão CTA */}
+        {/* Botêo CTA */}
         <div
           style={{
             transform: `scale(${buttonScale * pulse})`,

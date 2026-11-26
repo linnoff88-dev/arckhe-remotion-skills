@@ -54,7 +54,7 @@ export const RemotionRoot = () => {
 								'Trilha para Iniciantes',
 								'Comunidade Telegram',
 								'Projetos Open-Source',
-								'Formação em IA e Prompts',
+								'Formaçêo em IA e Prompts',
 							],
 							cta: {
 								text: 'Faça seu Cadastro',
@@ -93,7 +93,7 @@ export const RemotionRoot = () => {
 								'Trilha para Iniciantes',
 								'Comunidade Telegram',
 								'Projetos Open-Source',
-								'Formação em IA e Prompts',
+								'Formaçêo em IA e Prompts',
 							],
 							cta: {
 								text: 'Faça seu Cadastro',

@@ -103,7 +103,7 @@ export const IntroScene: React.FC<IntroSceneProps> = ({
           {title}
         </h1>
 
-        {/* Descrição */}
+        {/* Descriçêo */}
         <p
           style={{
             color: colors.text,

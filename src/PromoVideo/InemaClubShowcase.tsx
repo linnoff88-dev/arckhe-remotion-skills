@@ -30,7 +30,7 @@ const inemaData = {
   title: 'INEMA.CLUB',
   subtitle: 'Portal INEMA',
   slogan: 'Crie sua Equipe, Seu Time. Nós Ajudamos.',
-  description: 'Acesso centralizado aos seus cursos e plataformas. Preparação para o futuro com IA e Robótica.',
+  description: 'Acesso centralizado aos seus cursos e plataformas. Preparaçêo para o futuro com IA e Robótica.',
   heroText: 'Comece sua jornada agora e compartilhe as trilhas especiais para iniciantes. É aqui que o futuro começa — e ele precisa de você.',
 
   stats: [
@@ -111,7 +111,7 @@ const AnimatedText: React.FC<{
   );
 };
 
-// Seção 1: Introdução (0-9s)
+// Seçêo 1: Introduçêo (0-9s)
 const IntroSection: React.FC = () => {
   const frame = useCurrentFrame();
 
@@ -130,13 +130,13 @@ const IntroSection: React.FC = () => {
         {inemaData.description}
       </AnimatedText>
       <AnimatedText delay={60} type="body">
-        Preparação para profissionais especiais, criativos e adaptáveis para o mundo com IA e Robótica.
+        Preparaçêo para profissionais especiais, criativos e adaptáveis para o mundo com IA e Robótica.
       </AnimatedText>
     </div>
   );
 };
 
-// Seção 2: Estatísticas (9-18s)
+// Seçêo 2: Estatísticas (9-18s)
 const StatsSection: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -196,7 +196,7 @@ const StatsSection: React.FC = () => {
   );
 };
 
-// Seção 3: Trilha de Cursos (18-27s)
+// Seçêo 3: Trilha de Cursos (18-27s)
 const TrilhaSection: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -270,7 +270,7 @@ const TrilhaSection: React.FC = () => {
   );
 };
 
-// Seção 4: Repositórios (27-36s)
+// Seçêo 4: Repositórios (27-36s)
 const ReposSection: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -324,7 +324,7 @@ const ReposSection: React.FC = () => {
   );
 };
 
-// Seção 5: Comunidade e CTA (36-45s)
+// Seçêo 5: Comunidade e CTA (36-45s)
 const CommunitySection: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -406,7 +406,7 @@ const TVWithContent: React.FC<{ section: number }> = ({ section }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
 
-  // Rotação suave
+  // Rotaçêo suave
   const rotateY = interpolate(
     frame,
     [0, durationInFrames],
@@ -427,12 +427,12 @@ const TVWithContent: React.FC<{ section: number }> = ({ section }) => {
     config: { damping: 20, stiffness: 60 },
   });
 
-  // Scroll SINCRONIZADO com as seções (cada seção = 270 frames = 9 segundos)
-  // Seção 0: Intro (0-270) -> scroll 0
-  // Seção 1: Stats (270-540) -> scroll para stats
-  // Seção 2: Trilha (540-810) -> scroll para trilha
-  // Seção 3: Repos (810-1080) -> scroll para repos
-  // Seção 4: Community (1080-1350) -> scroll para community
+  // Scroll SINCRONIZADO com as seções (cada seçêo = 270 frames = 9 segundos)
+  // Seçêo 0: Intro (0-270) -> scroll 0
+  // Seçêo 1: Stats (270-540) -> scroll para stats
+  // Seçêo 2: Trilha (540-810) -> scroll para trilha
+  // Seçêo 3: Repos (810-1080) -> scroll para repos
+  // Seçêo 4: Community (1080-1350) -> scroll para community
   const scrollY = interpolate(
     frame,
     [0, 270, 540, 810, 1080, 1350],
@@ -491,7 +491,7 @@ const TVWithContent: React.FC<{ section: number }> = ({ section }) => {
               padding: 30,
             }}
           >
-            {/* ===== SEÇÃO 1: INTRO (frames 0-270) ===== */}
+            {/* ===== SEÇêO 1: INTRO (frames 0-270) ===== */}
             <div style={{ marginBottom: 50 }}>
               {/* Header */}
               <div
@@ -537,7 +537,7 @@ const TVWithContent: React.FC<{ section: number }> = ({ section }) => {
               </div>
             </div>
 
-            {/* ===== SEÇÃO 2: STATS (frames 270-540) ===== */}
+            {/* ===== SEÇêO 2: STATS (frames 270-540) ===== */}
             <div style={{ marginBottom: 50, paddingTop: 20 }}>
               <div style={{ fontSize: 22, fontWeight: 800, color: colors.text, marginBottom: 24, fontFamily, textAlign: 'center' }}>
                 📊 Números que Impressionam
@@ -562,7 +562,7 @@ const TVWithContent: React.FC<{ section: number }> = ({ section }) => {
               </div>
             </div>
 
-            {/* ===== SEÇÃO 3: TRILHA (frames 540-810) ===== */}
+            {/* ===== SEÇêO 3: TRILHA (frames 540-810) ===== */}
             <div style={{ marginBottom: 50, paddingTop: 20 }}>
               <div style={{ fontSize: 22, fontWeight: 800, color: colors.text, marginBottom: 24, fontFamily }}>
                 🎯 Trilha para Iniciantes
@@ -600,7 +600,7 @@ const TVWithContent: React.FC<{ section: number }> = ({ section }) => {
               ))}
             </div>
 
-            {/* ===== SEÇÃO 4: REPOS (frames 810-1080) ===== */}
+            {/* ===== SEÇêO 4: REPOS (frames 810-1080) ===== */}
             <div style={{ marginBottom: 50, paddingTop: 20 }}>
               <div style={{ fontSize: 22, fontWeight: 800, color: colors.text, marginBottom: 24, fontFamily }}>
                 📦 18 Repositórios Open Source
@@ -632,7 +632,7 @@ const TVWithContent: React.FC<{ section: number }> = ({ section }) => {
               </div>
             </div>
 
-            {/* ===== SEÇÃO 5: COMUNIDADE (frames 1080-1350) ===== */}
+            {/* ===== SEÇêO 5: COMUNIDADE (frames 1080-1350) ===== */}
             <div style={{ paddingTop: 20 }}>
               <div style={{ fontSize: 22, fontWeight: 800, color: colors.text, marginBottom: 24, fontFamily }}>
                 💬 25+ Canais Telegram

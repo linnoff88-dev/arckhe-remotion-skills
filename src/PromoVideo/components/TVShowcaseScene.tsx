@@ -22,7 +22,7 @@ interface TVShowcaseSceneProps {
   websiteUrl: string;
 }
 
-// Componente de informação que desce
+// Componente de informaçêo que desce
 const InfoItem: React.FC<{
   children: React.ReactNode;
   index: number;
@@ -183,7 +183,7 @@ const TVFrame: React.FC<{
               />
             </div>
           ) : (
-            // Placeholder animado quando não há screenshot
+            // Placeholder animado quando nêo há screenshot
             <div
               style={{
                 width: '100%',

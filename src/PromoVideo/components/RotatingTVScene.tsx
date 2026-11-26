@@ -92,7 +92,7 @@ const BigStat: React.FC<{
   );
 };
 
-// TV com rotação 3D rápida (180 graus)
+// TV com rotaçêo 3D rápida (180 graus)
 const RotatingTV: React.FC<{
   colors: ColorScheme;
   websiteUrl: string;
@@ -101,7 +101,7 @@ const RotatingTV: React.FC<{
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
 
-  // Rotação rápida 180 graus contínua
+  // Rotaçêo rápida 180 graus contínua
   const rotateY = interpolate(
     frame,
     [0, durationInFrames],
@@ -214,11 +214,11 @@ const RotatingTV: React.FC<{
                 textShadow: '0 2px 10px rgba(0,0,0,0.5)',
               }}
             >
-              Inovação e Conhecimento
+              Inovaçêo e Conhecimento
             </div>
           </div>
 
-          {/* Padrão de ondas animadas */}
+          {/* Padrêo de ondas animadas */}
           {[0, 1, 2, 3, 4].map((i) => (
             <div
               key={i}

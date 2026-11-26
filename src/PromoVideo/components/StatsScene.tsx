@@ -27,7 +27,7 @@ const StatCard: React.FC<{
   const opacity = interpolate(progress, [0, 1], [0, 1]);
   const y = interpolate(progress, [0, 1], [40, 0]);
 
-  // Animação do contador
+  // Animaçêo do contador
   const countProgress = spring({
     frame: frame - index * 8 - 10,
     fps,
@@ -119,7 +119,7 @@ export const StatsScene: React.FC<StatsSceneProps> = ({ stats, colors }) => {
           zIndex: 1,
         }}
       >
-        {/* Título da seção */}
+        {/* Título da seçêo */}
         <h2
           style={{
             color: colors.text,

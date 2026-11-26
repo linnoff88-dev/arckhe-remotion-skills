@@ -36,12 +36,12 @@ export interface PromoVideoProps {
 export const exampleSiteData: SiteData = {
   url: 'https://exemplo.com',
   title: 'Sua Plataforma Incrível',
-  description: 'Transforme suas ideias em realidade com nossa solução completa',
+  description: 'Transforme suas ideias em realidade com nossa soluçêo completa',
   stats: [
     { label: 'Usuários Ativos', value: '50K+' },
     { label: 'Países', value: '120+' },
     { label: 'Uptime', value: '99.9%' },
-    { label: 'Avaliação', value: '4.9★' },
+    { label: 'Avaliaçêo', value: '4.9★' },
   ],
   colors: {
     primary: '#6366f1',
@@ -53,7 +53,7 @@ export const exampleSiteData: SiteData = {
   screenshots: [],
   features: [
     'Interface Intuitiva',
-    'Integração Fácil',
+    'Integraçêo Fácil',
     'Suporte 24/7',
     'Segurança Avançada',
   ],

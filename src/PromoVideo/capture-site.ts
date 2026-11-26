@@ -39,7 +39,7 @@ export const captureInstructions = `
 Retornar um JSON com a estrutura SiteData
 `;
 
-// Função para extrair cores dominantes de uma página
+// Funçêo para extrair cores dominantes de uma página
 export const extractColorsScript = `
   // Script para executar no contexto da página
   const getComputedColors = () => {
@@ -53,7 +53,7 @@ export const extractColorsScript = `
     let primaryColor = '#6366f1';
     let accentColor = '#f59e0b';
 
-    // Tentar extrair cor do primeiro botão
+    // Tentar extrair cor do primeiro botêo
     if (buttons.length > 0) {
       const btnStyle = getComputedStyle(buttons[0]);
       if (btnStyle.backgroundColor !== 'rgba(0, 0, 0, 0)') {
@@ -72,7 +72,7 @@ export const extractColorsScript = `
   getComputedColors();
 `;
 
-// Função para extrair estatísticas
+// Funçêo para extrair estatísticas
 export const extractStatsScript = `
   // Procurar por números/estatísticas na página
   const extractStats = () => {
@@ -103,14 +103,14 @@ export const extractStatsScript = `
   extractStats();
 `;
 
-// Template de dados para quando não conseguir extrair
+// Template de dados para quando nêo conseguir extrair
 export const fallbackSiteData = (url: string): Partial<SiteData> => ({
   url,
   title: new URL(url).hostname.replace('www.', '').split('.')[0],
   description: 'Descubra uma nova forma de fazer as coisas',
   stats: [
     { label: 'Usuários', value: '10K+' },
-    { label: 'Avaliação', value: '4.8★' },
+    { label: 'Avaliaçêo', value: '4.8★' },
   ],
   features: ['Rápido', 'Seguro', 'Confiável'],
   cta: { text: 'Saiba Mais', url },
