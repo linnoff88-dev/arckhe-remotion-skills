@@ -13,7 +13,7 @@ import { loadFont } from '@remotion/google-fonts/Inter';
 
 const { fontFamily } = loadFont();
 
-// Cores do INEMA
+// Cores do ARCKHÉ
 const colors = {
   primary: '#8b5cf6',
   secondary: '#6366f1',
@@ -25,10 +25,10 @@ const colors = {
   text: '#ffffff',
 };
 
-// Dados completos do INEMA.CLUB
-const inemaData = {
-  title: 'INEMA.CLUB',
-  subtitle: 'Portal INEMA',
+// Dados completos do ARCKHÉ AI
+const ARCKHÉData = {
+  title: 'ARCKHÉ AI',
+  subtitle: 'Portal ARCKHÉ',
   slogan: 'Crie sua Equipe, Seu Time. Nós Ajudamos.',
   description: 'Acesso centralizado aos seus cursos e plataformas. Preparaçêo para o futuro com IA e Robótica.',
   heroText: 'Comece sua jornada agora e compartilhe as trilhas especiais para iniciantes. É aqui que o futuro começa — e ele precisa de você.',
@@ -59,15 +59,15 @@ const inemaData = {
   ],
 
   canais: [
-    'INEMA.VIP', 'INEMA.IA', 'INEMA.DEV', 'INEMA.AGENTES',
-    'INEMA.PROMPTS', 'INEMA.VIDEOS', 'INEMA.VISION', 'INEMA.VOZ',
-    'INEMA.TOOLS', 'INEMA.N8N', 'INEMA.Make', 'BMAD Método',
+    'ARCKHÉ.VIP', 'ARCKHÉ.IA', 'ARCKHÉ.DEV', 'ARCKHÉ.AGENTES',
+    'ARCKHÉ.PROMPTS', 'ARCKHÉ.VIDEOS', 'ARCKHÉ.VISION', 'ARCKHÉ.VOZ',
+    'ARCKHÉ.TOOLS', 'ARCKHÉ.N8N', 'ARCKHÉ.Make', 'BMAD Método',
   ],
 
   social: {
-    tiktok: ['@inema.tds', '@inema.tia', '@inemafuturos', '@inema.tech', '@inema.prompts', '@inema.robot'],
-    instagram: ['@inema.tds', '@inema.tia'],
-    youtube: '@inematdsx',
+    tiktok: ['@ARCKHÉ.tds', '@ARCKHÉ.tia', '@ARCKHÉfuturos', '@ARCKHÉ.tech', '@ARCKHÉ.prompts', '@ARCKHÉ.robot'],
+    instagram: ['@ARCKHÉ.tds', '@ARCKHÉ.tia'],
+    youtube: '@linnoff88-devx',
   },
 };
 
@@ -118,16 +118,16 @@ const IntroSection: React.FC = () => {
   return (
     <div style={{ padding: 60, maxWidth: 600 }}>
       <AnimatedText delay={0} type="subtitle">
-        Portal INEMA
+        Portal ARCKHÉ
       </AnimatedText>
       <AnimatedText delay={10} type="title">
-        INEMA.CLUB
+        ARCKHÉ AI
       </AnimatedText>
       <AnimatedText delay={25} type="body">
-        {inemaData.slogan}
+        {ARCKHÉData.slogan}
       </AnimatedText>
       <AnimatedText delay={40} type="body">
-        {inemaData.description}
+        {ARCKHÉData.description}
       </AnimatedText>
       <AnimatedText delay={60} type="body">
         Preparaçêo para profissionais especiais, criativos e adaptáveis para o mundo com IA e Robótica.
@@ -151,7 +151,7 @@ const StatsSection: React.FC = () => {
       </AnimatedText>
 
       <div style={{ marginTop: 40 }}>
-        {inemaData.stats.map((stat, i) => {
+        {ARCKHÉData.stats.map((stat, i) => {
           const delay = 30 + i * 20;
           const progress = spring({
             frame: frame - delay,
@@ -211,7 +211,7 @@ const TrilhaSection: React.FC = () => {
       </AnimatedText>
 
       <div style={{ marginTop: 30 }}>
-        {inemaData.trilha.map((curso, i) => {
+        {ARCKHÉData.trilha.map((curso, i) => {
           const delay = 35 + i * 25;
           const progress = spring({
             frame: frame - delay,
@@ -285,7 +285,7 @@ const ReposSection: React.FC = () => {
       </AnimatedText>
 
       <div style={{ marginTop: 30, display: 'flex', flexWrap: 'wrap', gap: 12 }}>
-        {inemaData.repos.map((repo, i) => {
+        {ARCKHÉData.repos.map((repo, i) => {
           const delay = 30 + i * 10;
           const progress = spring({
             frame: frame - delay,
@@ -341,7 +341,7 @@ const CommunitySection: React.FC = () => {
       </AnimatedText>
 
       <div style={{ marginTop: 24, display: 'flex', flexWrap: 'wrap', gap: 10 }}>
-        {inemaData.canais.slice(0, 8).map((canal, i) => {
+        {ARCKHÉData.canais.slice(0, 8).map((canal, i) => {
           const delay = 30 + i * 8;
           const progress = spring({
             frame: frame - delay,
@@ -394,7 +394,7 @@ const CommunitySection: React.FC = () => {
             boxShadow: `0 8px 30px ${colors.primary}66`,
           }}
         >
-          Acesse inema.club →
+          Acesse ARCKHÉ AI →
         </div>
       </div>
     </div>
@@ -505,7 +505,7 @@ const TVWithContent: React.FC<{ section: number }> = ({ section }) => {
                 }}
               >
                 <div style={{ fontSize: 28, fontWeight: 900, color: colors.primary, fontFamily }}>
-                  INEMA.CLUB
+                  ARCKHÉ AI
                 </div>
                 <div style={{ display: 'flex', gap: 20 }}>
                   {['Cursos', 'Comunidade', 'GitHub'].map((item) => (
@@ -543,7 +543,7 @@ const TVWithContent: React.FC<{ section: number }> = ({ section }) => {
                 📊 Números que Impressionam
               </div>
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: 20 }}>
-                {inemaData.stats.map((stat) => (
+                {ARCKHÉData.stats.map((stat) => (
                   <div
                     key={stat.label}
                     style={{
@@ -570,7 +570,7 @@ const TVWithContent: React.FC<{ section: number }> = ({ section }) => {
               <div style={{ fontSize: 14, color: colors.text, opacity: 0.6, marginBottom: 20, fontFamily }}>
                 Siga esta ordem para começar sua jornada:
               </div>
-              {inemaData.trilha.map((curso, i) => (
+              {ARCKHÉData.trilha.map((curso, i) => (
                 <div
                   key={curso.code}
                   style={{
@@ -606,7 +606,7 @@ const TVWithContent: React.FC<{ section: number }> = ({ section }) => {
                 📦 18 Repositórios Open Source
               </div>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
-                {inemaData.repos.map((repo) => (
+                {ARCKHÉData.repos.map((repo) => (
                   <div
                     key={repo.name}
                     style={{
@@ -638,7 +638,7 @@ const TVWithContent: React.FC<{ section: number }> = ({ section }) => {
                 💬 25+ Canais Telegram
               </div>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginBottom: 30 }}>
-                {inemaData.canais.map((canal) => (
+                {ARCKHÉData.canais.map((canal) => (
                   <div
                     key={canal}
                     style={{
@@ -664,7 +664,7 @@ const TVWithContent: React.FC<{ section: number }> = ({ section }) => {
                 {[
                   { name: 'TikTok', count: '6 contas' },
                   { name: 'Instagram', count: '2 contas' },
-                  { name: 'YouTube', count: '@inematdsx' },
+                  { name: 'YouTube', count: '@linnoff88-devx' },
                   { name: 'Facebook', count: '2 páginas' },
                 ].map((social) => (
                   <div
@@ -694,7 +694,7 @@ const TVWithContent: React.FC<{ section: number }> = ({ section }) => {
                   Faça parte da comunidade!
                 </div>
                 <div style={{ fontSize: 14, color: '#fff', opacity: 0.9, fontFamily, marginTop: 8 }}>
-                  Acesse inema.club →
+                  Acesse ARCKHÉ AI →
                 </div>
               </div>
             </div>
@@ -737,14 +737,14 @@ const TVWithContent: React.FC<{ section: number }> = ({ section }) => {
           boxShadow: `0 4px 25px ${colors.primary}66`,
         }}
       >
-        inema.club
+        ARCKHÉ AI
       </div>
     </div>
   );
 };
 
 // Componente principal
-export const InemaClubShowcase: React.FC = () => {
+export const ARCKHÉClubShowcase: React.FC = () => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
 
@@ -847,4 +847,4 @@ export const InemaClubShowcase: React.FC = () => {
   );
 };
 
-export default InemaClubShowcase;
+export default ARCKHÉClubShowcase;

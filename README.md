@@ -21,7 +21,7 @@ Copie a pasta `skills/remotion` para o diretêÂ³rio `.claude/skills/` do seu
 mkdir -p .claude/skills
 
 # Clonar e copiar a skill
-git clone git@github.com:inematds/remotion-skills.git /tmp/remotion-skills
+git clone git@github.com:linnoff88-dev/remotion-skills.git /tmp/remotion-skills
 cp -r /tmp/remotion-skills/skills/remotion .claude/skills/
 
 # Estrutura final
@@ -39,7 +39,7 @@ cp -r /tmp/remotion-skills/skills/remotion .claude/skills/
 New-Item -ItemType Directory -Force -Path .claude\skills
 
 # Clonar e copiar
-git clone git@github.com:inematds/remotion-skills.git $env:TEMP\remotion-skills
+git clone git@github.com:linnoff88-dev/remotion-skills.git $env:TEMP\remotion-skills
 Copy-Item -Recurse $env:TEMP\remotion-skills\skills\remotion .claude\skills\
 ```
 
@@ -49,7 +49,7 @@ O Claude Code reconhecerêÂ¡ automaticamente a skill e usarêÂ¡ as boas 
 
 ```bash
 # Clonar o repositêÂ³rio
-git clone git@github.com:inematds/remotion-skills.git
+git clone git@github.com:linnoff88-dev/remotion-skills.git
 cd remotion-skills
 
 # Instalar dependêÂªncias
@@ -62,7 +62,7 @@ npm run dev
 ### OpêÂ§êÂ£o 3: One-liner (Unix/Mac)
 
 ```bash
-mkdir -p .claude/skills && curl -sL https://github.com/inematds/remotion-skills/archive/main.tar.gz | tar -xz --strip-components=2 -C .claude/skills remotion-skills-main/skills/remotion
+mkdir -p .claude/skills && curl -sL https://github.com/linnoff88-dev/remotion-skills/archive/main.tar.gz | tar -xz --strip-components=2 -C .claude/skills remotion-skills-main/skills/remotion
 ```
 
 ## Tech Stack

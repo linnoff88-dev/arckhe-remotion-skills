@@ -212,7 +212,7 @@ const TVFrame: React.FC<{
                     fontFamily,
                   }}
                 >
-                  INEMA.CLUB
+                  ARCKHÉ AI
                 </div>
                 <div style={{ display: 'flex', gap: 15 }}>
                   {['Home', 'Cursos', 'Comunidade'].map((item) => (

@@ -3,18 +3,18 @@ import { TVShowcaseScene } from './components/TVShowcaseScene';
 import { CTAScene } from './components';
 import type { SiteData } from './types';
 
-interface InemaShowcaseProps {
+interface ARCKHÉShowcaseProps {
   siteData: SiteData;
 }
 
 /**
- * InemaShowcase - Vídeo promocional com layout TV
+ * ARCKHÉShowcase - Vídeo promocional com layout TV
  *
  * Layout:
  * - Esquerda: Informações descendo (título, stats, features)
  * - Direita: TV inclinada mostrando o site com scroll
  */
-export const InemaShowcase: React.FC<InemaShowcaseProps> = ({ siteData }) => {
+export const ARCKHÉShowcase: React.FC<ARCKHÉShowcaseProps> = ({ siteData }) => {
   const { title, description, stats, colors, features, cta, url, screenshots } = siteData;
 
   return (
@@ -45,4 +45,4 @@ export const InemaShowcase: React.FC<InemaShowcaseProps> = ({ siteData }) => {
   );
 };
 
-export default InemaShowcase;
+export default ARCKHÉShowcase;

@@ -31,7 +31,7 @@ const sisnemaData = {
     'SS3187: Formaçêo Linux (96h)',
     'MD102T: Microsoft 365 Admin',
     'SS3136: Redes Multiplataforma',
-    'INEMA: Inteligência Artificial',
+    'ARCKHÉ: Inteligência Artificial',
     'SS3546: Ciência de Dados',
     'SS3548: Data Science Avançado',
     'SS3567: Linux Shell Script',
