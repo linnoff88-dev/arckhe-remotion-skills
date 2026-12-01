@@ -4,7 +4,7 @@
 	"private": true,
 	"description": "Remotion Skills - Video creation templates and best practices",
 	"repository": {
-		"url": "https://github.com/linnoff88-dev/remotion-skills"
+		"url": "https://github.com/linnoff88-dev/arckhe-remotion-skills"
 	},
 	"scripts": {
 		"dev": "remotion studio",
