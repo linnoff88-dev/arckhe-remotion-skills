@@ -2,7 +2,7 @@
 
 > Tradução para português do README original. [English](README.md)
 
-[![arckhe-remotion-skills — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-remotion-skills/)
+[![arckhe-remotion-skills — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-remotion-skills/guia/)
 
 # Remotion Skills
 

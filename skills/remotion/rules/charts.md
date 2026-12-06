@@ -17,7 +17,7 @@ Instead, drive all animations from `useCurrentFrame()`.
 
 ## Bar Chart Animations
 
-See [Bar Chart Example](https://linnoff88-dev.github.io/arckhe-remotion-skills/) for a basic example implmentation.
+See [Bar Chart Example](https://linnoff88-dev.github.io/arckhe-remotion-skills/guia/) for a basic example implmentation.
 
 ### Staggered Bars
 
