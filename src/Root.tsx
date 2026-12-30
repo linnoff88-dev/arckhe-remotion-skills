@@ -25,7 +25,7 @@ export const RemotionRoot = () => {
 					}}
 				/>
 				<Composition<{ siteData: SiteData }>
-					id="ARCKHÉClub"
+					id="ARCKHEClub"
 					component={PromoVideo}
 					durationInFrames={300}
 					fps={30}
@@ -64,7 +64,7 @@ export const RemotionRoot = () => {
 					}}
 				/>
 				<Composition<{ siteData: SiteData }>
-					id="ARCKHÉTV"
+					id="ARCKHETV"
 					component={ARCKHÉShowcase}
 					durationInFrames={300}
 					fps={30}
@@ -111,7 +111,7 @@ export const RemotionRoot = () => {
 					height={1080}
 				/>
 				<Composition
-					id="ARCKHÉClub45s"
+					id="ARCKHEClub45s"
 					component={ARCKHÉClubShowcase}
 					durationInFrames={1350}
 					fps={30}

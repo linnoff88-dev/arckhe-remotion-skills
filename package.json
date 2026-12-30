@@ -8,7 +8,7 @@
 	},
 	"scripts": {
 		"dev": "remotion studio",
-		"build": "remotion render",
+		"build": "remotion render src/index.ts WordHighlight out/word-highlight.mp4",
 		"render": "remotion render"
 	},
 	"dependencies": {
